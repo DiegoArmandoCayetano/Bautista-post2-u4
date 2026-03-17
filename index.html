@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+ <meta charset="UTF-8">
+ <title>Registro de Usuario — U4</title>
+ <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+ <main class="contenedor">
+   <h1>Registro de Usuario</h1>
+
+   <form id="form-registro" novalidate>
+
+     <div class="campo-grupo">
+       <label>Nombre</label>
+       <input id="nombre" required minlength="3">
+       <span id="error-nombre" class="msg-error"></span>
+     </div>
+
+     <div class="campo-grupo">
+       <label>Email</label>
+       <input id="email" type="email" required>
+       <span id="error-email" class="msg-error"></span>
+     </div>
+
+     <div class="campo-grupo">
+       <label>Password</label>
+       <input id="password" type="password" required minlength="8">
+       <span id="error-password" class="msg-error"></span>
+     </div>
+
+     <div class="campo-grupo">
+       <label>Confirmar</label>
+       <input id="confirmar" type="password" required>
+       <span id="error-confirmar" class="msg-error"></span>
+     </div>
+
+     <div class="campo-grupo">
+       <label>Teléfono</label>
+       <input id="telefono" pattern="[0-9]{7,15}">
+       <span id="error-telefono" class="msg-error"></span>
+     </div>
+
+     <button type="submit">Registrarse</button>
+
+     <div id="mensaje-exito" class="oculto">
+       Registro exitoso
+     </div>
+
+   </form>
+ </main>
+
+ <script src="validacion.js" defer></script>
+</body>
+</html>

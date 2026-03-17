@@ -1,0 +1,42 @@
+body {
+ font-family: Arial;
+ background: #f5f5f5;
+}
+
+.contenedor {
+ width: 300px;
+ margin: auto;
+}
+
+input {
+ width: 100%;
+ padding: 8px;
+ margin: 5px 0;
+}
+
+.invalido {
+ border: 2px solid red;
+}
+
+.valido {
+ border: 2px solid green;
+}
+
+.msg-error {
+ color: red;
+ font-size: 12px;
+ display: none;
+}
+
+.msg-error.visible {
+ display: block;
+}
+
+.oculto {
+ display: none;
+}
+
+.visible {
+ display: block;
+ color: green;
+}
